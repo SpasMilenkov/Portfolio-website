@@ -17,9 +17,3 @@ pnpm dev
 ```sh
 pnpm build-only 
 ```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-pnpm lint
-```
