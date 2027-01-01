@@ -4,6 +4,21 @@ interface Point {
   detail: string;
 }
 
+interface Tool {
+  name: string
+  hue: number
+  icon: string
+  solid?: boolean
+  box?: string
+  rule?: 'evenodd'
+}
+
+interface ToolGroup {
+  area: string
+  hue: number
+  tools: Tool[]
+}
+
 const schools: Point[] = [
   {
     title: "Technical University Sofia",
@@ -33,7 +48,7 @@ const marks = {
 };
 
 // hue sets the hover color, icon is an SVG path on a 24x24 grid
-const stack = [
+const stack: ToolGroup[] = [
   {
     area: "Backend",
     hue: 300,
