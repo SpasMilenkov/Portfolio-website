@@ -647,7 +647,7 @@ h3 {
   height: 0.5rem;
   margin-top: 0.5rem;
   border-radius: 2px;
-  background: oklch(78% 0.14 60);
+  background: light-dark(oklch(55% 0.16 60), oklch(78% 0.14 60));
 }
 
 .schools p {
